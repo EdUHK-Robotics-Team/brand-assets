@@ -8,11 +8,11 @@ Markdown 文案 ──┐
 自定义 CSS ─────┘
 ```
 
-使用 [md2card](https://md2card.cn) 将 Markdown 文案结合自定义 CSS 渲染成卡片样式的推文图，再发布到微信/小红书。
+使用 [md2card](https://md2card.com) 将 Markdown 文案结合自定义 CSS 渲染成卡片样式的推文图，再发布到微信/小红书。
 
 > 注：md2card 有两个官方网站
 > https://md2card.cn 和 https://md2card.com
-> 均适用
+> 均适用(推荐使用https://md2card.com)
 
 
 ## 文件说明
@@ -38,7 +38,7 @@ Markdown 文案 ──┐
 ## 使用流程
 
 1. 撰写推文文案（Markdown）
-2. 在 md2card 导入 `robotics_md_template.css`
+2. 在 md2card 导入 `robotics_md_template.css`(若在手机预览时觉得文本部分过窄，则使用宽体版本)
 3. 用该 CSS 渲染 Markdown，导出卡片图
 4. 发布到微信/小红书
 
