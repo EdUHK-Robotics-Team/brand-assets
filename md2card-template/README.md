@@ -10,6 +10,11 @@ Markdown 文案 ──┐
 
 使用 [md2card](https://md2card.cn) 将 Markdown 文案结合自定义 CSS 渲染成卡片样式的推文图，再发布到微信/小红书。
 
+> 注：md2card 有两个官方网站
+> https://md2card.cn 和 https://md2card.com
+> 均适用
+
+
 ## 文件说明
 
 | 文件 | 说明 |
